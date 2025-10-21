@@ -1,0 +1,14 @@
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\bin\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.exe
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\bin\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.deps.json
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\bin\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.runtimeconfig.json
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\bin\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.dll
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\bin\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.pdb
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\obj\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\obj\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.AssemblyInfoInputs.cache
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\obj\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.AssemblyInfo.cs
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\obj\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.csproj.CoreCompileInputs.cache
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\obj\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.dll
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\obj\Debug\net7.0\refint\SOLID-ISP-Interface-Segregation-Principle.dll
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\obj\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.pdb
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\obj\Debug\net7.0\SOLID-ISP-Interface-Segregation-Principle.genruntimeconfig.cache
+C:\Users\nk812\Downloads\ISP-Complete-CodeRepo\SOLID-ISP-Interface-Segregation-Principle\obj\Debug\net7.0\ref\SOLID-ISP-Interface-Segregation-Principle.dll
